@@ -1,11 +1,10 @@
-#+title: Hiroshima.lisp
 #+author: conao3
 
-[[https://github.com/conao3/hiroshima.lisp][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/hiroshima.lisp.png]]
-
-[[https://github.com/conao3/hiroshima.lisp/blob/master/LICENSE][https://img.shields.io/github/license/conao3/hiroshima.lisp.svg?style=flat-square]]
-[[https://github.com/conao3/hiroshima.lisp/releases][https://img.shields.io/github/tag/conao3/hiroshima.lisp.svg?style=flat-square]]
-[[https://app.netlify.com/sites/lisp/deploys][https://api.netlify.com/api/v1/badges/848233ef-a374-46f0-a148-3348b19d826c/deploy-status]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="hiroshima.lisp: hiroshima.lisp hugo source" width="880"></p>
+#+html: <p align="center"><strong>hiroshima.lisp hugo source</strong></p>
+#+html: <p align="center"><a href="https://github.com/conao3/hiroshima.lisp/stargazers"><img src="https://img.shields.io/github/stars/conao3/hiroshima.lisp?style=flat" alt="GitHub stars"></a></p>
+#+html: <p align="center"><a href="#about">About</a> | <a href="#getting-started">Getting Started</a> | <a href="#license">License</a> | <a href="#author">Author</a></p>
+#+html: <h1>hiroshima.lisp</h1>
 
 * About
 
