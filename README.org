@@ -1,7 +1,7 @@
 #+author: conao3
 
-#+html: <p align="center"><img src="docs/assets/banner.png" alt="hiroshima.lisp: hiroshima.lisp hugo source" width="880"></p>
-#+html: <p align="center"><strong>hiroshima.lisp hugo source</strong></p>
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="hiroshima.lisp: Source of the Hiroshima.lisp blog, built with Hugo" width="880"></p>
+#+html: <p align="center"><strong>Source of the Hiroshima.lisp blog, built with Hugo</strong></p>
 #+html: <p align="center"><a href="https://github.com/conao3/hiroshima.lisp/stargazers"><img src="https://img.shields.io/github/stars/conao3/hiroshima.lisp?style=flat" alt="GitHub stars"></a></p>
 #+html: <p align="center"><a href="#about">About</a> | <a href="#getting-started">Getting Started</a> | <a href="#license">License</a> | <a href="#author">Author</a></p>
 #+html: <h1>hiroshima.lisp</h1>
