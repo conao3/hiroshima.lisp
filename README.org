@@ -11,6 +11,10 @@
 
 This repository contains the source files for [[https://lisp.netlify.app][Hiroshima.lisp]], a blog built with Hugo.
 
+[[./images/home.png]]
+
+Screenshot of a local build with the sample posts in this repository (the mail address is a dummy).
+
 * Getting Started
 
 ** Creating a New Article
@@ -21,6 +25,12 @@ Generate a new blog post from the template:
 hugo new blog/{{blog-title}}
 #+end_src
 
+A published article looks like this:
+
+[[./images/article.png]]
+
+Screenshot of a local build with the sample posts in this repository.
+
 ** Running the Development Server
 
 Preview your changes locally with live reload:
@@ -28,6 +38,12 @@ Preview your changes locally with live reload:
 #+begin_src shell
 hugo server -D
 #+end_src
+
+Posts are grouped by tag on the =/tags/= page:
+
+[[./images/tags.png]]
+
+Screenshot of a local build with the sample posts in this repository.
 
 ** Deploying
 
